@@ -1,0 +1,65 @@
+<style>
+    * {
+        margin:0px;
+        padding:0px;
+    }
+    text {
+        pointer-events: none;
+        text-anchor: middle;
+    }
+
+    .selectedVenn {
+        fill: #bbddff;
+    }
+
+</style>
+
+<svg id="venn" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 400" width="400" height="300">
+    <style>
+        @keyframes myAnimation {
+            from {stroke-dashoffset: 0;}
+            to {stroke-dashoffset: 1;}
+        }
+
+        path {
+            fill: white;
+            stroke:black;
+            stroke-width: 0.01px;
+        }
+
+        path:hover {
+            animation: mymove 5s infinite;
+            stroke: black;
+            stroke-dasharray: 0.1;
+            animation-name: myAnimation;
+            animation-timing-function: linear;
+            stroke-width: 0.02px;
+            z-index: 999;
+        }
+    </style>
+    <g transform="matrix(134,0,0,134,205,143)">
+        <path fill="#f00" d="M1 0A1 1 0 0 0-1 0"/>
+        <path fill="#0f0" d="M-1 0A1 1 0 0 0 0 1.73"/>
+        <path fill="#00f" d="M0 1.73A1 1 0 0 0 1 0"/>
+        <path fill="#ff0" d="M0 0A1 1 0 0 0-1 0 1 1 0 0 0-.5.87"/>
+        <path fill="#0ff" d="M-.5.87A1 1 0 0 0 0 1.73 1 1 0 0 0 .5.87"/>
+        <path fill="#f0f" d="M.5.87A1 1 0 0 0 1 0 1 1 0 0 0 0 0"/>
+        <path fill="#fff" d="M0 0A1 1 0 0 0-.5.87 1 1 0 0 0 .5.87 1 1 0 0 0 0 0"/>
+        <use xlink:href="path:hover" />
+    </g>
+    <text font-size="60" fill="#FF8888" font-family="sans-serif">
+        <tspan id="A" x="215" y="90"></tspan>
+        <tspan id="B" x="85" y="310"></tspan>
+        <tspan id="C" x="335" y="310"></tspan>
+        <tspan id="AnB" x="130" y="200"></tspan>
+        <tspan id="AnC" x="300" y="200"></tspan>
+        <tspan id="BnC" x="200" y="340"></tspan>
+        <tspan id="AnBnC" x="200" y="230"></tspan>
+    </text>
+    <text font-size="60" fill="#ffffff88" style="stroke:#000000;" font-family="sans-serif">
+        <tspan x="215" y="90">A</tspan>
+        <tspan x="85" y="310">B</tspan>
+        <tspan x="335" y="310">C</tspan>
+    </text>
+    </svg>
+</svg>

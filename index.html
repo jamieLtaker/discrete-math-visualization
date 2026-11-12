@@ -7,78 +7,73 @@
 
     </head>
     <body>
+        <h1>Discrete Math Visualizer</h1>
+
+        <nav>
+            <a href="#incexc">Inclusion-Exclusion</a>
+            <a href="#basic-counting">Counting</a>
+            <a href="#permutations">Permutations</a>
+            <a href="#pigeonhole">Pigeonhole</a>
+            <a href="#graph-theory">Graph Theory</a>
+            <a href="#formula-verify">Formula Verification</a>
+        </nav>
+
         <main>
+            <section id="incexc">
 
-            <nav>
-                <a href="#inclusion-exclusion">Inclusion-Exclusion</a>
-                <a href="#basic-counting">Counting</a>
-                <a href="#permutations">Permutations</a>
-                <a href="#pigeonhole">Pigeonhole</a>
-                <a href="#graph-theory">Graph Theory</a>
-                <a href="#formula-verify">Formula Verification</a>
-            </nav>
-
-            <section id="inclusion-exclusion">
-
-                <br>
                 <div class="row">
 
 
                     <div id="options">
                         <fieldset>
+                            <legend>Parameters</legend>
+                            <input id="set_amt" name="set_amt" type="number" min="1" max="4" value="3" size="10"/>
+                            <label for="set_amt">No. Sets</label>
+                        </fieldset>
+
+                        <br>
+
+                        <fieldset>
                             <legend>Operations</legend>
-                            <ul>
+                            <ul id="operation_list">
                                 <li>
-                                    <input type="text" size="20" /><button>X</button>
-                                </li>
-                                <li>
-                                    <button>Blank</button><button>From Selection</button>
+                                    <input type="text" size="25" />
+                                    <input name="output" disabled type="text" size="5" />
                                 </li>
                             </ul>
+                        </fieldset>
+
+                        <br>
+
+                        <fieldset>
+                            <legend>Selection Formulae</legend>
+                            <p id="select_tutorial">Drag to select</p>
+                            <div id="reps">
+                                <small>Set</small>
+                                <ul id="rep_selection">
+                                    <li>
+                                        <input type="text" size="25" />
+                                        <button>↑</button>
+                                    </li>
+                                </ul>
+                                <small>Cardinality</small>
+                                <ul id="rep_count">
+                                    <li>
+                                        <input type="text" size="25" />
+                                        <button>↑</button>
+                                    </li>
+                                </ul>
+                            </div>
                         </fieldset>
 
                     </div>
 
 
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 400" width="400" height="300">
-                        <style>
-                            @keyframes myAnimation {
-                                from {stroke-dashoffset: 0;}
-                                to {stroke-dashoffset: 1;}
-                            }
+                    <iframe id="venn_frame" width="400" height="300" src="venn3.html" scrolling="no"></iframe>
 
-                            path {
-                                fill: transparent;
-                                stroke:black;
-                                stroke-width: 0.01px;
-                            }
-
-                            path:hover {
-                                animation: mymove 5s infinite;
-                                fill: white;
-                                stroke: black;
-                                stroke-dasharray: 0.1;
-                                animation-name: myAnimation;
-                                animation-timing-function: linear;
-                                stroke-width: 0.02px;
-                                z-index: 999;
-                            }
-                        </style>
-                        <g transform="matrix(134,0,0,134,205,143)">
-                            <path fill="#f00" d="M1 0A1 1 0 0 0-1 0"/>
-                            <path fill="#0f0" d="M-1 0A1 1 0 0 0 0 1.73"/>
-                            <path fill="#00f" d="M0 1.73A1 1 0 0 0 1 0"/>
-                            <path fill="#ff0" d="M0 0A1 1 0 0 0-1 0 1 1 0 0 0-.5.87"/>
-                            <path fill="#0ff" d="M-.5.87A1 1 0 0 0 0 1.73 1 1 0 0 0 .5.87"/>
-                            <path fill="#f0f" d="M.5.87A1 1 0 0 0 1 0 1 1 0 0 0 0 0"/>
-                            <path fill="#fff" d="M0 0A1 1 0 0 0-.5.87 1 1 0 0 0 .5.87 1 1 0 0 0 0 0"/>
-                            <use xlink:href="path:hover" />
-                        </g>
-                    </svg>
+                    <script src="incexc.js"></script>
                 </div>
-                <p>Placeholder</p>
             </section>
-
 
 
 
@@ -137,6 +132,15 @@
                 <p>Placeholder</p>
 
             </section>
+
+
+
+            <br>
+            <footer>
+                <hr>
+                <small>Created by <a href="https://github.com/jamieLtaker">Jamie Larson</a> for Dr. Bardzell, Salisbury University, 2026</small>
+
+            </footer>
         </main>
     </body>
 </html>
