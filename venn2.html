@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            * {
+                margin:0px;
+                padding:0px;
+            }
+        </style>
+    </head>
+    <body>
+        <svg id="venn" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 400" width="400" height="300">
+            <style>
+                @keyframes myAnimation {
+                    from {stroke-dashoffset: 0;}
+                    to {stroke-dashoffset: 1;}
+                }
+
+                path {
+                    fill: white;
+                    stroke:black;
+                    stroke-width: 0.01px;
+                }
+
+                path:hover {
+                    animation: mymove 5s infinite;
+                    stroke: black;
+                    stroke-dasharray: 0.1;
+                    animation-name: myAnimation;
+                    animation-timing-function: linear;
+                    stroke-width: 0.02px;
+                    z-index: 999;
+                }
+                text {
+                    pointer-events: none;
+                    text-anchor: middle;
+                }
+
+                .selectedVenn {
+                    fill: #bbddff;
+                }
+            </style>
+            <g transform="matrix(134,0,0,134,205,100)">
+                <path  id="B"  fill="#0f0" d="M-1 0A1 1 0 0 0 0 1.73"/>
+                <path id="C" fill="#00f" d="M0 1.73A1 1 0 0 0 1 0"/>
+                <path id="BnC" fill="#0ff" d="M0  0A1 1 0 0 0 0 1.73 1 1 0 0 0 0  0"/>
+            </g>
+            <text font-size="60" fill="#ffffff88" style="stroke:#000000;" font-family="sans-serif">
+                <tspan x="85" y="310">B</tspan>
+                <tspan x="335" y="310">C</tspan>
+            </text>
+        </svg>
+    </body>
+</html
+
+
