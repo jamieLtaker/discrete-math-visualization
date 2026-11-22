@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            * {
+                margin:0px;
+                padding:0px;
+            }
+        </style>
+    </head>
+    <body>
+        <svg id="venn" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 400" width="400" height="300">
+            <style>
+                @keyframes myAnimation {
+                    from {stroke-dashoffset: 0;}
+                    to {stroke-dashoffset: 150;}
+                }
+
+                path {
+                    fill: white;
+                    stroke:black;
+                    stroke-width: 1.5px;
+                }
+
+                path:hover {
+                    animation: mymove 5s infinite;
+                    stroke: black;
+                    stroke-dasharray: 15;
+                    animation-name: myAnimation;
+                    animation-timing-function: linear;
+                    stroke-width: 3px;
+                    z-index: 999;
+                }
+                text {
+                    pointer-events: none;
+                    text-anchor: middle;
+                }
+
+                .selectedVenn {
+                    fill: #bbddff;
+                }
+            </style>
+            <g transform="translate(20, 10) scale(0.6, 0.6)">
+                <path id="A" fill="#00f" d="M75 200A282 141 45 0 0 325 620 "/>
+                <path id="B" fill="#00f" d="M325 620A282 141 -45 0 0  555 200"/>
+                <path id="C" fill="#00f" d="M325 155 A 282 141 45 0 0 160 375"/>
+                <path id="D" fill="#00f" d="M495 370A282 141 -45 0 0 325 155"/>
+                <path id="AnB" fill="#00f" d="M275 255   A282 141 45 0 0  75 200    282 141 45 0 0 160 375"/>
+                <path id="BnD" fill="#00f" d="M490 375   A282 141 -45 0 0  575 200    282 141 -45 0 0 375 255"/>
+            </g>
+        </svg>
+    </body>
+</html
+
+
