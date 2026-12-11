@@ -34,47 +34,25 @@
                         <br>
 
                         <fieldset>
-                            <legend>Operations</legend>
-                            <ul id="operation_list">
-                                <li>
-                                    <input type="text" size="25" />
-                                    <input name="output" disabled type="text" size="5" />
-                                </li>
-                            </ul>
+                            <legend>Selection</legend>
+                            <input type="text" id="operation_input" class="input" placeholder="e.g. (A-(B+C)) + (A&B-C)" style="width:100%;">
+
+                            <div id="cardinality_inputs">
+                            <h4>Set Cardinalities</h4>
+                            <div id="letter_input_container"></div>
+                            </div>
                         </fieldset>
 
                         <br>
-
-                        <fieldset>
-                            <legend>Selection Formulae</legend>
-                            <p id="select_tutorial">Drag to select</p>
-                            <div id="reps">
-                                <small>Set</small>
-
-                                <template id="rep_template">
-                                    <li>
-                                        <input type="text" size="25" />
-                                        <button>&#x2191;</button>
-                                    </li>
-                                </template>
-
-                                <ul id="rep_selection">
-                                </ul>
-
-                                <small>Cardinality</small>
-
-                                <ul id="rep_count">
-                                </ul>
-
-                            </div>
-                        </fieldset>
 
                     </div>
 
 
                     <iframe id="venn_frame" width="400" height="300" src="venn3.html" scrolling="no"></iframe>
 
-                    <script src="incexc.js"></script>
+                    <script src="math.js"></script>
+                    <script src="include_exclude_toolkit.js"></script>
+                    <script src="include_exclude_page.js"></script>
                 </div>
             </section>
 
